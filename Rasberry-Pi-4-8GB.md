@@ -1,0 +1,1 @@
+Configuració del sistema.
